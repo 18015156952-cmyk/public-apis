@@ -1,6 +1,12 @@
-#这是我的练手记录
+# 这是我的练手记录
 这是我 Fork 的第一个开源项目，用来学习 GitHub 的 Star / Fork / 提交流程。
+## 我学到的
 
+- **Star** — 收藏别人的项目
+- **Fork** — 复制一份到自己账号
+- **Commit** — 保存修改
+
+> 参考项目：[public-apis](https://github.com/public-apis/public-apis)
 <h1 align="center">Public APIs</h1>
 
 <div align="center">Sponsored by</div>
