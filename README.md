@@ -1,3 +1,6 @@
+#这是我的练手记录
+这是我 Fork 的第一个开源项目，用来学习 GitHub 的 Star / Fork / 提交流程。
+
 <h1 align="center">Public APIs</h1>
 
 <div align="center">Sponsored by</div>
